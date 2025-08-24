@@ -1,0 +1,19 @@
+Başlangıç: [16,21,11,8,12,22]
+Bölme Aşamaları (Divide)
+[16,21,11] ve [8,12,22] olarak ikiye böl.
+[16,21,11] → [16] ve [21,11]
+[21,11] → [21] ve [11]
+[8,12,22] → [8,12] ve [22]
+[8,12] → [8] ve [12]
+
+Birleştirme ve Sıralama (Merge)
+[21] ve [11] → [11,21]
+[16] ve [11,21] → [11,16,21]
+[8] ve [12] → [8,12]
+[8,12] ve [22] → [8,12,22]
+[11,16,21] ve [8,12,22] → [8,11,12,16,21,22]
+
+Big-O Gösterimi
+Best Case: O(n log n)
+Average Case: O(n log n)
+Worst Case: O(n log n)
